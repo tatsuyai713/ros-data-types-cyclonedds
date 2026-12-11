@@ -42,6 +42,7 @@ endif()
 add_compile_options(-Wno-narrowing)
 
 add_subdirectory(builtin_interfaces)
+add_subdirectory(rosgraph_msgs)
 add_subdirectory(unique_identifier_msgs)
 add_subdirectory(std_msgs)
 add_subdirectory(std_srvs)
