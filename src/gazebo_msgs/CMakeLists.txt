@@ -5,14 +5,13 @@ project(gazebo_msgs LANGUAGES CXX VERSION 1.0.0)
 # ------------------------------------------------------------
 # Compiler / dependencies
 # ------------------------------------------------------------
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS  OFF)
 
 add_compile_options(-Wall -Wextra -Wnon-virtual-dtor
                     -Wno-deprecated-declarations -Wno-unused-result)
 
-find_package(Boost REQUIRED)
 find_package(CycloneDDS REQUIRED COMPONENTS CXX)
 find_package(CycloneDDS-CXX REQUIRED)
 

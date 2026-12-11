@@ -3,6 +3,8 @@
 
 #include <type_traits>
 
+#include "dds/topic/TopicTraits.hpp"
+
 template <typename T>
 struct ParentTypeTraits;
 
@@ -13,12 +15,18 @@ template<typename...>
 using void_t = void;
 
 template<typename T, typename = void>
-struct is_message : std::false_type
+struct has_parent_type_traits : std::false_type
 {
 };
 
 template<typename T>
-struct is_message<T, void_t<typename ParentTypeTraits<T>::Type>> : std::true_type
+struct has_parent_type_traits<T, void_t<typename ParentTypeTraits<T>::Type>> : std::true_type
+{
+};
+
+template<typename T, typename = void>
+struct is_message : std::integral_constant<bool,
+    has_parent_type_traits<T>::value || (dds::topic::is_topic_type<T>::value != 0)>
 {
 };
 
