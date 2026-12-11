@@ -1,2 +1,4 @@
 build
 build-qnx
+__pycache__/
+*.pyc
