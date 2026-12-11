@@ -30,7 +30,7 @@ struct PointCloud2 {
     boolean is_bigendian; 
     unsigned long point_step; 
     unsigned long row_step; 
-    sequence<octet> data; 
+    sequence<uint8> data; 
     boolean is_dense; 
 }; 
  

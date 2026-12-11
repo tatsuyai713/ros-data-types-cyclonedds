@@ -25,7 +25,7 @@ module nav_msgs { module msg {
 struct OccupancyGrid { 
     std_msgs::msg::Header header; 
     nav_msgs::msg::MapMetaData info; 
-    sequence<octet> data; 
+    sequence<int8> data; 
 }; 
  
 }; };  // module msg::nav_msgs 

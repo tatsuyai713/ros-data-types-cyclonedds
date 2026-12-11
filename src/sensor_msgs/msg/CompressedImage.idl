@@ -24,7 +24,7 @@ module sensor_msgs { module msg {
 struct CompressedImage { 
     std_msgs::msg::Header header; 
     string format; 
-    sequence<octet> data; 
+    sequence<uint8> data; 
 }; 
  
 }; };  // module msg::sensor_msgs 

@@ -19,16 +19,16 @@
  
 module tf2_msgs { module msg { 
  
-const octet TF2Error__NO_ERROR = 0; 
-const octet TF2Error__LOOKUP_ERROR = 1; 
-const octet TF2Error__CONNECTIVITY_ERROR = 2; 
-const octet TF2Error__EXTRAPOLATION_ERROR = 3; 
-const octet TF2Error__INVALID_ARGUMENT_ERROR = 4; 
-const octet TF2Error__TIMEOUT_ERROR = 5; 
-const octet TF2Error__TRANSFORM_ERROR = 6; 
+const uint8 TF2Error__NO_ERROR = 0; 
+const uint8 TF2Error__LOOKUP_ERROR = 1; 
+const uint8 TF2Error__CONNECTIVITY_ERROR = 2; 
+const uint8 TF2Error__EXTRAPOLATION_ERROR = 3; 
+const uint8 TF2Error__INVALID_ARGUMENT_ERROR = 4; 
+const uint8 TF2Error__TIMEOUT_ERROR = 5; 
+const uint8 TF2Error__TRANSFORM_ERROR = 6; 
  
 struct TF2Error { 
-    octet error; 
+    uint8 error; 
     string error_string; 
 }; 
  

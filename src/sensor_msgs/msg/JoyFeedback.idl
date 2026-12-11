@@ -19,13 +19,13 @@
  
 module sensor_msgs { module msg { 
  
-const octet JoyFeedback__TYPE_LED = 0; 
-const octet JoyFeedback__TYPE_RUMBLE = 1; 
-const octet JoyFeedback__TYPE_BUZZER = 2; 
+const uint8 JoyFeedback__TYPE_LED = 0; 
+const uint8 JoyFeedback__TYPE_RUMBLE = 1; 
+const uint8 JoyFeedback__TYPE_BUZZER = 2; 
  
 struct JoyFeedback { 
-    octet type; 
-    octet id; 
+    uint8 type; 
+    uint8 id; 
     float intensity; 
 }; 
  

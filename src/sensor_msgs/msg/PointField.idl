@@ -19,19 +19,19 @@
  
 module sensor_msgs { module msg { 
  
-const octet PointField__INT8 = 1; 
-const octet PointField__UINT8 = 2; 
-const octet PointField__INT16 = 3; 
-const octet PointField__UINT16 = 4; 
-const octet PointField__INT32 = 5; 
-const octet PointField__UINT32 = 6; 
-const octet PointField__FLOAT32 = 7; 
-const octet PointField__FLOAT64 = 8; 
+const uint8 PointField__INT8 = 1; 
+const uint8 PointField__UINT8 = 2; 
+const uint8 PointField__INT16 = 3; 
+const uint8 PointField__UINT16 = 4; 
+const uint8 PointField__INT32 = 5; 
+const uint8 PointField__UINT32 = 6; 
+const uint8 PointField__FLOAT32 = 7; 
+const uint8 PointField__FLOAT64 = 8; 
  
 struct PointField { 
     string name; 
     unsigned long offset; 
-    octet datatype; 
+    uint8 datatype; 
     unsigned long count; 
 }; 
  

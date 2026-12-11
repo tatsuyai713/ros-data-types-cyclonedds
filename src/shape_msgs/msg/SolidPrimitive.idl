@@ -19,21 +19,21 @@
  
 module shape_msgs { module msg { 
  
-const octet SolidPrimitive__BOX = 1; 
-const octet SolidPrimitive__SPHERE = 2; 
-const octet SolidPrimitive__CYLINDER = 3; 
-const octet SolidPrimitive__CONE = 4; 
-const octet SolidPrimitive__BOX_X = 0; 
-const octet SolidPrimitive__BOX_Y = 1; 
-const octet SolidPrimitive__BOX_Z = 2; 
-const octet SolidPrimitive__SPHERE_RADIUS = 0; 
-const octet SolidPrimitive__CYLINDER_HEIGHT = 0; 
-const octet SolidPrimitive__CYLINDER_RADIUS = 1; 
-const octet SolidPrimitive__CONE_HEIGHT = 0; 
-const octet SolidPrimitive__CONE_RADIUS = 1; 
+const uint8 SolidPrimitive__BOX = 1; 
+const uint8 SolidPrimitive__SPHERE = 2; 
+const uint8 SolidPrimitive__CYLINDER = 3; 
+const uint8 SolidPrimitive__CONE = 4; 
+const uint8 SolidPrimitive__BOX_X = 0; 
+const uint8 SolidPrimitive__BOX_Y = 1; 
+const uint8 SolidPrimitive__BOX_Z = 2; 
+const uint8 SolidPrimitive__SPHERE_RADIUS = 0; 
+const uint8 SolidPrimitive__CYLINDER_HEIGHT = 0; 
+const uint8 SolidPrimitive__CYLINDER_RADIUS = 1; 
+const uint8 SolidPrimitive__CONE_HEIGHT = 0; 
+const uint8 SolidPrimitive__CONE_RADIUS = 1; 
  
 struct SolidPrimitive { 
-    octet type; 
+    uint8 type; 
     sequence<double, 3> dimensions; 
 }; 
  

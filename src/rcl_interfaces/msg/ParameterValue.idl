@@ -18,7 +18,7 @@ const octet PARAMETER_STRING_ARRAY = 9;
 @nested 
 struct ParameterValue { 
 
-    octet type;
+    uint8 type;
     boolean bool_value;
     long long integer_value;
     double double_value;

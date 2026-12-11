@@ -41,7 +41,7 @@ struct ImageMarker {
     geometry_msgs::msg::Point position; 
     float scale; 
     std_msgs::msg::ColorRGBA outline_color; 
-    octet filled; 
+    uint8 filled; 
     std_msgs::msg::ColorRGBA fill_color; 
     builtin_interfaces::msg::Duration lifetime; 
     sequence<geometry_msgs::msg::Point> points; 

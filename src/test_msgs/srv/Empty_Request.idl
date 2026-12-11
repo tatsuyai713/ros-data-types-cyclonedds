@@ -20,7 +20,7 @@
 module test_msgs { module srv { 
  
 struct Empty_Request { 
-    boolean _dummy; 
+    uint8 structure_needs_at_least_one_member; 
 }; 
  
 }; };  // module srv::test_msgs 

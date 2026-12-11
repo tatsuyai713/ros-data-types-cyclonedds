@@ -26,9 +26,9 @@ struct Image {
     unsigned long height; 
     unsigned long width; 
     string encoding; 
-    octet is_bigendian; 
+    uint8 is_bigendian; 
     unsigned long step; 
-    sequence<octet> data; 
+    sequence<uint8> data; 
 }; 
  
 }; };  // module msg::sensor_msgs 

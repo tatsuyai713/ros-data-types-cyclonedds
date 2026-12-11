@@ -23,19 +23,19 @@
  
 module visualization_msgs { module msg { 
  
-const octet InteractiveMarkerFeedback__KEEP_ALIVE = 0; 
-const octet InteractiveMarkerFeedback__POSE_UPDATE = 1; 
-const octet InteractiveMarkerFeedback__MENU_SELECT = 2; 
-const octet InteractiveMarkerFeedback__BUTTON_CLICK = 3; 
-const octet InteractiveMarkerFeedback__MOUSE_DOWN = 4; 
-const octet InteractiveMarkerFeedback__MOUSE_UP = 5; 
+const uint8 InteractiveMarkerFeedback__KEEP_ALIVE = 0; 
+const uint8 InteractiveMarkerFeedback__POSE_UPDATE = 1; 
+const uint8 InteractiveMarkerFeedback__MENU_SELECT = 2; 
+const uint8 InteractiveMarkerFeedback__BUTTON_CLICK = 3; 
+const uint8 InteractiveMarkerFeedback__MOUSE_DOWN = 4; 
+const uint8 InteractiveMarkerFeedback__MOUSE_UP = 5; 
  
 struct InteractiveMarkerFeedback { 
     std_msgs::msg::Header header; 
     string client_id; 
     string marker_name; 
     string control_name; 
-    octet event_type; 
+    uint8 event_type; 
     geometry_msgs::msg::Pose pose; 
     unsigned long menu_entry_id; 
     geometry_msgs::msg::Point mouse_point; 

@@ -22,10 +22,10 @@
  
 module sensor_msgs { module msg { 
  
-const octet NavSatFix__COVARIANCE_TYPE_UNKNOWN = 0; 
-const octet NavSatFix__COVARIANCE_TYPE_APPROXIMATED = 1; 
-const octet NavSatFix__COVARIANCE_TYPE_DIAGONAL_KNOWN = 2; 
-const octet NavSatFix__COVARIANCE_TYPE_KNOWN = 3; 
+const uint8 NavSatFix__COVARIANCE_TYPE_UNKNOWN = 0; 
+const uint8 NavSatFix__COVARIANCE_TYPE_APPROXIMATED = 1; 
+const uint8 NavSatFix__COVARIANCE_TYPE_DIAGONAL_KNOWN = 2; 
+const uint8 NavSatFix__COVARIANCE_TYPE_KNOWN = 3; 
  
 struct NavSatFix { 
     std_msgs::msg::Header header; 
@@ -34,7 +34,7 @@ struct NavSatFix {
     double longitude; 
     double altitude; 
     double position_covariance[9]; 
-    octet position_covariance_type; 
+    uint8 position_covariance_type; 
 }; 
  
 }; };  // module msg::sensor_msgs 
