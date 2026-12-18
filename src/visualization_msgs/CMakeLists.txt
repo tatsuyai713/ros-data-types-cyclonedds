@@ -165,7 +165,7 @@ target_include_directories(visualization_msgs
 
 target_link_libraries(visualization_msgs
     PUBLIC CycloneDDS::ddsc CycloneDDS-CXX::ddscxx Boost::boost
-    geometry_msgs
+    geometry_msgs sensor_msgs
     )
 
 target_compile_definitions(visualization_msgs
