@@ -1,33 +1,43 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#include "builtin_interfaces/msg/Time.idl" 
-#include "builtin_interfaces/msg/Duration.idl" 
-#include "geometry_msgs/msg/Wrench.idl" 
-#include "geometry_msgs/msg/Point.idl" 
- 
-module gazebo_msgs { module srv { 
- 
-struct ApplyBodyWrench_Request { 
-    string body_name; 
-    string reference_frame; 
-    geometry_msgs::msg::Point reference_point; 
-    geometry_msgs::msg::Wrench wrench; 
-    builtin_interfaces::msg::Time start_time; 
-    builtin_interfaces::msg::Duration duration; 
-}; 
- 
-}; };  // module srv::gazebo_msgs 
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from gazebo_msgs/srv/ApplyBodyWrench.srv
+// generated code does not contain a copyright notice
+// This file holds ApplyBodyWrench_Request of gazebo_msgs/srv/ApplyBodyWrench.
+
+#ifndef __gazebo_msgs__srv__ApplyBodyWrench_Request__idl
+#define __gazebo_msgs__srv__ApplyBodyWrench_Request__idl
+
+#include "builtin_interfaces/msg/Duration.idl"
+#include "builtin_interfaces/msg/Time.idl"
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Wrench.idl"
+
+module gazebo_msgs {
+  module srv {
+    struct ApplyBodyWrench_Request {
+      // Gazebo body to apply wrench (linear force and torque)
+      // wrench is applied in the gazebo world by default
+      // body names are prefixed by model name, e.g. pr2::base_link
+      string body_name;
+      // wrench is defined in the reference frame of this entity
+      // use inertial frame if left empty
+      // frame names are bodies prefixed by model name, e.g. pr2::base_link
+      string reference_frame;
+      // wrench is defined at this location in the reference frame
+      geometry_msgs::msg::Point reference_point;
+      // wrench applied to the origin of the body
+      geometry_msgs::msg::Wrench wrench;
+      // (optional) wrench application start time (seconds)
+      // if start_time is not specified, or
+      // start_time < current time, start as soon as possible
+      builtin_interfaces::msg::Time start_time;
+      // optional duration of wrench application time (seconds)
+      // if duration < 0, apply wrench continuously without end
+      // if duration = 0, do nothing
+      // if duration < step size, apply wrench
+      // for one step size
+      builtin_interfaces::msg::Duration duration;
+    };
+  };
+};
+
+#endif  // __gazebo_msgs__srv__ApplyBodyWrench_Request__idl

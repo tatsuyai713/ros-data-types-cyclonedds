@@ -1,19 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from action_msgs/msg/GoalStatusArray.msg
+// generated code does not contain a copyright notice
+
 #ifndef __action_msgs__msg__GoalStatusArray__idl
 #define __action_msgs__msg__GoalStatusArray__idl
 
 #include "action_msgs/msg/GoalStatus.idl"
-#include "builtin_interfaces/msg/Time.idl"
 
-module action_msgs
-{
-  module msg
-  {
-    struct GoalStatusArray
-    {
-      builtin_interfaces::msg::Time stamp;
+module action_msgs {
+  module msg {
+    // An array of goal statuses.
+    struct GoalStatusArray {
       sequence<action_msgs::msg::GoalStatus> status_list;
     };
   };
 };
 
-#endif
+#endif  // __action_msgs__msg__GoalStatusArray__idl

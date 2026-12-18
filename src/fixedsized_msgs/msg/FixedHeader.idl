@@ -1,16 +1,19 @@
+// fixedsized_msgs/msg/FixedHeader is not an interface of ROS 2 Jazzy.
+// It is written in the same layout as the IDL that rosidl_adapter generates.
+
 #ifndef __fixedsized_msgs__msg__FixedHeader__idl
 #define __fixedsized_msgs__msg__FixedHeader__idl
 
-#include "FixedString64.idl"
-#include "FixedTime.idl"
+#include "fixedsized_msgs/msg/FixedString64.idl"
+#include "fixedsized_msgs/msg/FixedTime.idl"
 
-module fixedsized_msgs { module msg {
-
-struct FixedHeader {
-    fixedsized_msgs::msg::FixedTime stamp;
-    fixedsized_msgs::msg::FixedString64 frame_id;
+module fixedsized_msgs {
+  module msg {
+    struct FixedHeader {
+      fixedsized_msgs::msg::FixedTime stamp;
+      fixedsized_msgs::msg::FixedString64 frame_id;
+    };
+  };
 };
 
-}; };  // module msg::fixedsized_msgs
-
-#endif
+#endif  // __fixedsized_msgs__msg__FixedHeader__idl

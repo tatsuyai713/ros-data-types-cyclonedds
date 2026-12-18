@@ -1,13 +1,16 @@
+// fixedsized_msgs/msg/FixedString128 is not an interface of ROS 2 Jazzy.
+// It is written in the same layout as the IDL that rosidl_adapter generates.
+
 #ifndef __fixedsized_msgs__msg__FixedString128__idl
 #define __fixedsized_msgs__msg__FixedString128__idl
 
-module fixedsized_msgs { module msg {
-
-struct FixedString128 {
-    unsigned long size;
-    octet data[128];
+module fixedsized_msgs {
+  module msg {
+    struct FixedString128 {
+      uint32 size;
+      octet data[128];
+    };
+  };
 };
 
-}; };  // module msg::fixedsized_msgs
-
-#endif
+#endif  // __fixedsized_msgs__msg__FixedString128__idl

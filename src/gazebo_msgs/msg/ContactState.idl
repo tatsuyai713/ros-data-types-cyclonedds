@@ -1,33 +1,34 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#include "geometry_msgs/msg/Vector3.idl" 
-#include "geometry_msgs/msg/Wrench.idl" 
- 
-module gazebo_msgs { module msg { 
- 
-struct ContactState { 
-    string info; 
-    string collision1_name; 
-    string collision2_name; 
-    sequence<geometry_msgs::msg::Wrench> wrenches; 
-    geometry_msgs::msg::Wrench total_wrench; 
-    sequence<geometry_msgs::msg::Vector3> contact_positions; 
-    sequence<geometry_msgs::msg::Vector3> contact_normals; 
-    sequence<double> depths; 
-}; 
- 
-}; };  // module msg::gazebo_msgs 
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from gazebo_msgs/msg/ContactState.msg
+// generated code does not contain a copyright notice
+
+#ifndef __gazebo_msgs__msg__ContactState__idl
+#define __gazebo_msgs__msg__ContactState__idl
+
+#include "geometry_msgs/msg/Vector3.idl"
+#include "geometry_msgs/msg/Wrench.idl"
+
+module gazebo_msgs {
+  module msg {
+    struct ContactState {
+      // text info on this contact
+      string info;
+      // name of contact collision1
+      string collision1_name;
+      // name of contact collision2
+      string collision2_name;
+      // list of forces/torques
+      sequence<geometry_msgs::msg::Wrench> wrenches;
+      // sum of forces/torques in every DOF
+      geometry_msgs::msg::Wrench total_wrench;
+      // list of contact position
+      sequence<geometry_msgs::msg::Vector3> contact_positions;
+      // list of contact normals
+      sequence<geometry_msgs::msg::Vector3> contact_normals;
+      // list of penetration depths
+      sequence<double> depths;
+    };
+  };
+};
+
+#endif  // __gazebo_msgs__msg__ContactState__idl

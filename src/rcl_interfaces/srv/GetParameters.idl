@@ -1,17 +1,22 @@
-#ifndef __rcl_interfaces__msg__GetParameters__idl 
-#define __rcl_interfaces__msg__GetParameters__idl 
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from rcl_interfaces/srv/GetParameters.srv
+// generated code does not contain a copyright notice
 
-#include "rcl_interfaces/msg/ParameterValue.idl" 
+#ifndef __rcl_interfaces__srv__GetParameters__idl
+#define __rcl_interfaces__srv__GetParameters__idl
 
-module rcl_interfaces { module msg { 
+#include "rcl_interfaces/msg/ParameterValue.idl"
 
-@nested 
-struct GetParameters { 
-    sequence<string> names;
-    sequence<rcl_interfaces::msg::ParameterValue> values;
-}; 
+module rcl_interfaces {
+  module srv {
+    struct GetParameters_Request {
+      // A list of parameter names to get.
+      sequence<string> names;
+    };
+    struct GetParameters_Response {
+      sequence<rcl_interfaces::msg::ParameterValue> values;
+    };
+  };
+};
 
-}; };  // module msg::rcl_interfaces 
-
-#endif
-
+#endif  // __rcl_interfaces__srv__GetParameters__idl

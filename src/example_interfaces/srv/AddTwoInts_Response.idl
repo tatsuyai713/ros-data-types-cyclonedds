@@ -1,16 +1,17 @@
-/* 
- * example_interfaces/srv/AddTwoInts_Response.idl 
- */ 
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from example_interfaces/srv/AddTwoInts.srv
+// generated code does not contain a copyright notice
+// This file holds AddTwoInts_Response of example_interfaces/srv/AddTwoInts.
 
-#ifndef __example_interfaces__srv__AddTwoInts_Response__idl 
-#define __example_interfaces__srv__AddTwoInts_Response__idl 
+#ifndef __example_interfaces__srv__AddTwoInts_Response__idl
+#define __example_interfaces__srv__AddTwoInts_Response__idl
 
-module example_interfaces { module srv { 
+module example_interfaces {
+  module srv {
+    struct AddTwoInts_Response {
+      int64 sum;
+    };
+  };
+};
 
-struct AddTwoInts_Response { 
-    int64 sum; 
-}; 
-
-}; };  // module srv::example_interfaces 
-
-#endif
+#endif  // __example_interfaces__srv__AddTwoInts_Response__idl

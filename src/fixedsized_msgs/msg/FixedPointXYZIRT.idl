@@ -1,18 +1,21 @@
+// fixedsized_msgs/msg/FixedPointXYZIRT is not an interface of ROS 2 Jazzy.
+// It is written in the same layout as the IDL that rosidl_adapter generates.
+
 #ifndef __fixedsized_msgs__msg__FixedPointXYZIRT__idl
 #define __fixedsized_msgs__msg__FixedPointXYZIRT__idl
 
-module fixedsized_msgs { module msg {
-
-struct FixedPointXYZIRT {
-    float x;
-    float y;
-    float z;
-    float intensity;
-    unsigned short ring;
-    unsigned short return_type;
-    float time;
+module fixedsized_msgs {
+  module msg {
+    struct FixedPointXYZIRT {
+      float x;
+      float y;
+      float z;
+      float intensity;
+      uint16 ring;
+      uint16 return_type;
+      float time;
+    };
+  };
 };
 
-}; };  // module msg::fixedsized_msgs
-
-#endif
+#endif  // __fixedsized_msgs__msg__FixedPointXYZIRT__idl

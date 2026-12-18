@@ -1,32 +1,36 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-module gazebo_msgs { module msg { 
- 
-struct ODEJointProperties { 
-    sequence<double> damping; 
-    sequence<double> hiStop; 
-    sequence<double> loStop; 
-    sequence<double> erp; 
-    sequence<double> cfm; 
-    sequence<double> stop_erp; 
-    sequence<double> stop_cfm; 
-    sequence<double> fudge_factor; 
-    sequence<double> fmax; 
-    sequence<double> vel; 
-}; 
- 
-}; };  // module msg::gazebo_msgs 
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from gazebo_msgs/msg/ODEJointProperties.msg
+// generated code does not contain a copyright notice
+
+#ifndef __gazebo_msgs__msg__ODEJointProperties__idl
+#define __gazebo_msgs__msg__ODEJointProperties__idl
+
+module gazebo_msgs {
+  module msg {
+    // access to low level joint properties, change these at your own risk
+    struct ODEJointProperties {
+      // joint damping
+      sequence<double> damping;
+      // joint limit
+      sequence<double> hi_stop;
+      // joint limit
+      sequence<double> lo_stop;
+      // set joint erp
+      sequence<double> erp;
+      // set joint cfm
+      sequence<double> cfm;
+      // set joint erp for joint limit "contact" joint
+      sequence<double> stop_erp;
+      // set joint cfm for joint limit "contact" joint
+      sequence<double> stop_cfm;
+      // joint fudge_factor applied at limits, see ODE manual for info.
+      sequence<double> fudge_factor;
+      // ode joint param fmax
+      sequence<double> fmax;
+      // ode joint param vel
+      sequence<double> vel;
+    };
+  };
+};
+
+#endif  // __gazebo_msgs__msg__ODEJointProperties__idl

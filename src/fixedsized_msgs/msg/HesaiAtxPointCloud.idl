@@ -1,22 +1,25 @@
+// fixedsized_msgs/msg/HesaiAtxPointCloud is not an interface of ROS 2 Jazzy.
+// It is written in the same layout as the IDL that rosidl_adapter generates.
+
 #ifndef __fixedsized_msgs__msg__HesaiAtxPointCloud__idl
 #define __fixedsized_msgs__msg__HesaiAtxPointCloud__idl
 
-#include "FixedHeader.idl"
-#include "FixedPointXYZIRT.idl"
-#include "FixedString32.idl"
+#include "fixedsized_msgs/msg/FixedHeader.idl"
+#include "fixedsized_msgs/msg/FixedPointXYZIRT.idl"
+#include "fixedsized_msgs/msg/FixedString32.idl"
 
-module fixedsized_msgs { module msg {
-
-struct HesaiAtxPointCloud {
-    fixedsized_msgs::msg::FixedHeader header;
-    fixedsized_msgs::msg::FixedString32 sensor_model;
-    unsigned long height;
-    unsigned long width;
-    unsigned long point_count;
-    boolean is_dense;
-    fixedsized_msgs::msg::FixedPointXYZIRT points[524288];
+module fixedsized_msgs {
+  module msg {
+    struct HesaiAtxPointCloud {
+      fixedsized_msgs::msg::FixedHeader header;
+      fixedsized_msgs::msg::FixedString32 sensor_model;
+      uint32 height;
+      uint32 width;
+      uint32 point_count;
+      boolean is_dense;
+      fixedsized_msgs::msg::FixedPointXYZIRT points[524288];
+    };
+  };
 };
 
-}; };  // module msg::fixedsized_msgs
-
-#endif
+#endif  // __fixedsized_msgs__msg__HesaiAtxPointCloud__idl

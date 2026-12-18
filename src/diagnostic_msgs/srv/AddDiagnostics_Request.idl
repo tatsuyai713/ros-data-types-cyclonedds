@@ -1,28 +1,28 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#ifndef __diagnostic_msgs__srv__AddDiagnostics_Request__idl__ 
-#define __diagnostic_msgs__srv__AddDiagnostics_Request__idl__ 
- 
-module diagnostic_msgs { module srv { 
- 
-struct AddDiagnostics_Request { 
-    string load_namespace; 
-}; 
- 
-}; };  // module srv::diagnostic_msgs 
- 
-#endif
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from diagnostic_msgs/srv/AddDiagnostics.srv
+// generated code does not contain a copyright notice
+// This file holds AddDiagnostics_Request of diagnostic_msgs/srv/AddDiagnostics.
+
+#ifndef __diagnostic_msgs__srv__AddDiagnostics_Request__idl
+#define __diagnostic_msgs__srv__AddDiagnostics_Request__idl
+
+module diagnostic_msgs {
+  module srv {
+    struct AddDiagnostics_Request {
+      // The load_namespace parameter defines the namespace where parameters for the
+      // initialization of analyzers in the diagnostic aggregator have been loaded. The
+      // value should be a global name (i.e. /my/name/space), not a relative
+      // (my/name/space) or private (~my/name/space) name. Analyzers will not be added
+      // if a non-global name is used. The call will also fail if the namespace
+      // contains parameters that follow a namespace structure that does not conform to
+      // that expected by the analyzer definitions. See
+      // http://wiki.ros.org/diagnostics/Tutorials/Configuring%20Diagnostic%20Aggregators
+      // and http://wiki.ros.org/diagnostics/Tutorials/Using%20the%20GenericAnalyzer
+      // for examples of the structure of yaml files which are expected to have been
+      // loaded into the namespace.
+      string load_namespace;
+    };
+  };
+};
+
+#endif  // __diagnostic_msgs__srv__AddDiagnostics_Request__idl

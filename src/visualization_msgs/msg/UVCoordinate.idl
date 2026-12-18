@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from visualization_msgs/msg/UVCoordinate.msg
+// generated code does not contain a copyright notice
+
+#ifndef __visualization_msgs__msg__UVCoordinate__idl
+#define __visualization_msgs__msg__UVCoordinate__idl
+
+module visualization_msgs {
+  module msg {
+    // Location of the pixel as a ratio of the width of a 2D texture.
+    // Values should be in range:.
+    struct UVCoordinate {
+      float u;
+      float v;
+    };
+  };
+};
+
+#endif  // __visualization_msgs__msg__UVCoordinate__idl

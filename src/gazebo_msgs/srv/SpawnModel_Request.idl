@@ -1,29 +1,31 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#include "geometry_msgs/msg/Pose.idl" 
- 
-module gazebo_msgs { module srv { 
- 
-struct SpawnModel_Request { 
-    string model_name; 
-    string model_xml; 
-    string robot_namespace; 
-    geometry_msgs::msg::Pose initial_pose; 
-    string reference_frame; 
-}; 
- 
-}; };  // module srv::gazebo_msgs 
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from gazebo_msgs/srv/SpawnModel.srv
+// generated code does not contain a copyright notice
+// This file holds SpawnModel_Request of gazebo_msgs/srv/SpawnModel.
+
+#ifndef __gazebo_msgs__srv__SpawnModel_Request__idl
+#define __gazebo_msgs__srv__SpawnModel_Request__idl
+
+#include "geometry_msgs/msg/Pose.idl"
+
+module gazebo_msgs {
+  module srv {
+    struct SpawnModel_Request {
+      // name of the model to be spawn
+      string model_name;
+      // this should be an urdf or gazebo xml
+      string model_xml;
+      // spawn robot and all ROS interfaces under this namespace
+      string robot_namespace;
+      // only applied to canonical body
+      geometry_msgs::msg::Pose initial_pose;
+      // initial_pose is defined relative to the frame of this model/body
+      // if left empty or "world", then gazebo world frame is used
+      // if non-existent model/body is specified, an error is returned
+      //   and the model is not spawned
+      string reference_frame;
+    };
+  };
+};
+
+#endif  // __gazebo_msgs__srv__SpawnModel_Request__idl

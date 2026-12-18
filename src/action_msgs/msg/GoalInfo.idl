@@ -1,19 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from action_msgs/msg/GoalInfo.msg
+// generated code does not contain a copyright notice
+
 #ifndef __action_msgs__msg__GoalInfo__idl
 #define __action_msgs__msg__GoalInfo__idl
 
 #include "builtin_interfaces/msg/Time.idl"
 #include "unique_identifier_msgs/msg/UUID.idl"
 
-module action_msgs
-{
-  module msg
-  {
-    struct GoalInfo
-    {
-      builtin_interfaces::msg::Time stamp;
+module action_msgs {
+  module msg {
+    // Goal ID
+    struct GoalInfo {
       unique_identifier_msgs::msg::UUID goal_id;
+      // Time when the goal was accepted
+      builtin_interfaces::msg::Time stamp;
     };
   };
 };
 
-#endif
+#endif  // __action_msgs__msg__GoalInfo__idl

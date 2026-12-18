@@ -1,34 +1,28 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#ifndef __sensor_msgs__msg__JoyFeedback__idl 
-#define __sensor_msgs__msg__JoyFeedback__idl 
- 
-module sensor_msgs { module msg { 
- 
-const uint8 JoyFeedback__TYPE_LED = 0; 
-const uint8 JoyFeedback__TYPE_RUMBLE = 1; 
-const uint8 JoyFeedback__TYPE_BUZZER = 2; 
- 
-struct JoyFeedback { 
-    uint8 type; 
-    uint8 id; 
-    float intensity; 
-}; 
- 
-}; };  // module msg::sensor_msgs 
- 
-#endif
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from sensor_msgs/msg/JoyFeedback.msg
+// generated code does not contain a copyright notice
+
+#ifndef __sensor_msgs__msg__JoyFeedback__idl
+#define __sensor_msgs__msg__JoyFeedback__idl
+
+module sensor_msgs {
+  module msg {
+    module JoyFeedback_Constants {
+      const uint8 TYPE_LED = 0;
+      const uint8 TYPE_RUMBLE = 1;
+      const uint8 TYPE_BUZZER = 2;
+    };
+    // Declare of the type of feedback
+    struct JoyFeedback {
+      uint8 type;
+      // This will hold an id number for each type of each feedback.
+      // Example, the first led would be id=0, the second would be id=1
+      uint8 id;
+      // Intensity of the feedback, from 0.0 to 1.0, inclusive.  If device is
+      // actually binary, driver should treat 0<=x<0.5 as off, 0.5<=x<=1 as on.
+      float intensity;
+    };
+  };
+};
+
+#endif  // __sensor_msgs__msg__JoyFeedback__idl

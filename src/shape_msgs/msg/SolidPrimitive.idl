@@ -1,42 +1,59 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#ifndef __shape_msgs__msg__SolidPrimitive__idl 
-#define __shape_msgs__msg__SolidPrimitive__idl 
- 
-module shape_msgs { module msg { 
- 
-const uint8 SolidPrimitive__BOX = 1; 
-const uint8 SolidPrimitive__SPHERE = 2; 
-const uint8 SolidPrimitive__CYLINDER = 3; 
-const uint8 SolidPrimitive__CONE = 4; 
-const uint8 SolidPrimitive__BOX_X = 0; 
-const uint8 SolidPrimitive__BOX_Y = 1; 
-const uint8 SolidPrimitive__BOX_Z = 2; 
-const uint8 SolidPrimitive__SPHERE_RADIUS = 0; 
-const uint8 SolidPrimitive__CYLINDER_HEIGHT = 0; 
-const uint8 SolidPrimitive__CYLINDER_RADIUS = 1; 
-const uint8 SolidPrimitive__CONE_HEIGHT = 0; 
-const uint8 SolidPrimitive__CONE_RADIUS = 1; 
- 
-struct SolidPrimitive { 
-    uint8 type; 
-    sequence<double, 3> dimensions; 
-}; 
- 
-}; };  // module msg::shape_msgs 
- 
-#endif
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from shape_msgs/msg/SolidPrimitive.msg
+// generated code does not contain a copyright notice
+
+#ifndef __shape_msgs__msg__SolidPrimitive__idl
+#define __shape_msgs__msg__SolidPrimitive__idl
+
+#include "geometry_msgs/msg/Polygon.idl"
+
+module shape_msgs {
+  module msg {
+    module SolidPrimitive_Constants {
+      const uint8 BOX = 1;
+      const uint8 SPHERE = 2;
+      const uint8 CYLINDER = 3;
+      const uint8 CONE = 4;
+      const uint8 PRISM = 5;
+      // The meaning of the shape dimensions: each constant defines the index in the 'dimensions' array.
+      // For type BOX, the X, Y, and Z dimensions are the length of the corresponding sides of the box.
+      const uint8 BOX_X = 0;
+      const uint8 BOX_Y = 1;
+      const uint8 BOX_Z = 2;
+      // For the SPHERE type, only one component is used, and it gives the radius of the sphere.
+      const uint8 SPHERE_RADIUS = 0;
+      // For the CYLINDER and CONE types, the center line is oriented along the Z axis.
+      // Therefore the CYLINDER_HEIGHT (CONE_HEIGHT) component of dimensions gives the
+      // height of the cylinder (cone).
+      // The CYLINDER_RADIUS (CONE_RADIUS) component of dimensions gives the radius of
+      // the base of the cylinder (cone).
+      // Cone and cylinder primitives are defined to be circular. The tip of the cone
+      // is pointing up, along +Z axis.
+      const uint8 CYLINDER_HEIGHT = 0;
+      const uint8 CYLINDER_RADIUS = 1;
+      const uint8 CONE_HEIGHT = 0;
+      const uint8 CONE_RADIUS = 1;
+      // For the type PRISM, the center line is oriented along Z axis.
+      // The PRISM_HEIGHT component of dimensions gives the
+      // height of the prism.
+      // The polygon defines the Z axis centered base of the prism.
+      // The prism is constructed by extruding the base in +Z and -Z
+      // directions by half of the PRISM_HEIGHT
+      // Only x and y fields of the points are used in the polygon.
+      // Points of the polygon are ordered counter-clockwise.
+      const uint8 PRISM_HEIGHT = 0;
+    };
+    // Defines box, sphere, cylinder, cone and prism.
+    // All shapes are defined to have their bounding boxes centered around 0,0,0.
+    struct SolidPrimitive {
+      // The type of the shape
+      uint8 type;
+      // The dimensions of the shape
+      // At no point will dimensions have a length > 3.
+      sequence<double, 3> dimensions;
+      geometry_msgs::msg::Polygon polygon;
+    };
+  };
+};
+
+#endif  // __shape_msgs__msg__SolidPrimitive__idl

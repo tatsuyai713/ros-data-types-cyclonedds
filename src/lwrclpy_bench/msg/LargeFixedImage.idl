@@ -1,13 +1,16 @@
+// lwrclpy_bench/msg/LargeFixedImage is not an interface of ROS 2 Jazzy.
+// It is written in the same layout as the IDL that rosidl_adapter generates.
+
 #ifndef __lwrclpy_bench__msg__LargeFixedImage__idl
 #define __lwrclpy_bench__msg__LargeFixedImage__idl
 
-module lwrclpy_bench { module msg {
-
-struct LargeFixedImage {
-    unsigned long seq;
-    octet data[2073600];
+module lwrclpy_bench {
+  module msg {
+    struct LargeFixedImage {
+      uint32 seq;
+      octet data[2073600];
+    };
+  };
 };
 
-}; };  // module msg::lwrclpy_bench
-
-#endif
+#endif  // __lwrclpy_bench__msg__LargeFixedImage__idl

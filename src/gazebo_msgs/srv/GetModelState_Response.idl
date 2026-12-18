@@ -1,31 +1,33 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#include "std_msgs/msg/Header.idl" 
-#include "geometry_msgs/msg/Pose.idl" 
-#include "geometry_msgs/msg/Twist.idl" 
- 
-module gazebo_msgs { module srv { 
- 
-struct GetModelState_Response { 
-    std_msgs::msg::Header header; 
-    geometry_msgs::msg::Pose pose; 
-    geometry_msgs::msg::Twist twist; 
-    boolean success; 
-    string status_message; 
-}; 
- 
-}; };  // module srv::gazebo_msgs 
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from gazebo_msgs/srv/GetModelState.srv
+// generated code does not contain a copyright notice
+// This file holds GetModelState_Response of gazebo_msgs/srv/GetModelState.
+
+#ifndef __gazebo_msgs__srv__GetModelState_Response__idl
+#define __gazebo_msgs__srv__GetModelState_Response__idl
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "geometry_msgs/msg/Twist.idl"
+#include "std_msgs/msg/Header.idl"
+
+module gazebo_msgs {
+  module srv {
+    struct GetModelState_Response {
+      // Standard metadata for higher-level stamped data types.
+      // * header.seq holds the number of requests since the plugin started
+      // * header.stamp timestamp related to the pose
+      // * header.frame_id not used but currently filled with the relative_entity_name
+      std_msgs::msg::Header header;
+      // pose of model in relative entity frame
+      geometry_msgs::msg::Pose pose;
+      // twist of model in relative entity frame
+      geometry_msgs::msg::Twist twist;
+      // return true if get successful
+      boolean success;
+      // comments if available
+      string status_message;
+    };
+  };
+};
+
+#endif  // __gazebo_msgs__srv__GetModelState_Response__idl

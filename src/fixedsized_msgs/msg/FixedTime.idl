@@ -1,13 +1,16 @@
+// fixedsized_msgs/msg/FixedTime is not an interface of ROS 2 Jazzy.
+// It is written in the same layout as the IDL that rosidl_adapter generates.
+
 #ifndef __fixedsized_msgs__msg__FixedTime__idl
 #define __fixedsized_msgs__msg__FixedTime__idl
 
-module fixedsized_msgs { module msg {
-
-struct FixedTime {
-    long sec;
-    unsigned long nanosec;
+module fixedsized_msgs {
+  module msg {
+    struct FixedTime {
+      int32 sec;
+      uint32 nanosec;
+    };
+  };
 };
 
-}; };  // module msg::fixedsized_msgs
-
-#endif
+#endif  // __fixedsized_msgs__msg__FixedTime__idl

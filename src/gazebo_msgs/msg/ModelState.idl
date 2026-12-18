@@ -1,29 +1,30 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#include "geometry_msgs/msg/Pose.idl" 
-#include "geometry_msgs/msg/Twist.idl" 
- 
-module gazebo_msgs { module msg { 
- 
-struct ModelState { 
-    string model_name; 
-    geometry_msgs::msg::Pose pose; 
-    geometry_msgs::msg::Twist twist; 
-    string reference_frame; 
-}; 
- 
-}; };  // module msg::gazebo_msgs 
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from gazebo_msgs/msg/ModelState.msg
+// generated code does not contain a copyright notice
+
+#ifndef __gazebo_msgs__msg__ModelState__idl
+#define __gazebo_msgs__msg__ModelState__idl
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "geometry_msgs/msg/Twist.idl"
+
+module gazebo_msgs {
+  module msg {
+    // Deprecated, kept for ROS 1 bridge.
+    // Use EntityState
+    // Set Gazebo Model pose and twist
+    struct ModelState {
+      // model to set state (pose and twist)
+      string model_name;
+      // desired pose in reference frame
+      geometry_msgs::msg::Pose pose;
+      // desired twist in reference frame
+      geometry_msgs::msg::Twist twist;
+      // set pose/twist relative to the frame of this entity (Body/Model)
+      // leave empty or "world" or "map" defaults to world-frame
+      string reference_frame;
+    };
+  };
+};
+
+#endif  // __gazebo_msgs__msg__ModelState__idl

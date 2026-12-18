@@ -1,34 +1,40 @@
-/* 
- * Copyright 2012-2018 Open Source Robotics Foundation 
- * 
- * Licensed under the Apache License, Version 2.0 (the "License"); 
- * you may not use this file except in compliance with the License. 
- * You may obtain a copy of the License at 
- * 
- *     http://www.apache.org/licenses/LICENSE-2.0 
- * 
- * Unless required by applicable law or agreed to in writing, software 
- * distributed under the License is distributed on an "AS IS" BASIS, 
- * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
- * See the License for the specific language governing permissions and 
- * limitations under the License. 
- */ 
- 
-#ifndef __sensor_msgs__msg__JointState__idl 
-#define __sensor_msgs__msg__JointState__idl 
- 
-#include "std_msgs/msg/Header.idl" 
- 
-module sensor_msgs { module msg { 
- 
-struct JointState { 
-    std_msgs::msg::Header header; 
-    sequence<string> name; 
-    sequence<double> position; 
-    sequence<double> velocity; 
-    sequence<double> effort; 
-}; 
- 
-}; };  // module msg::sensor_msgs 
- 
-#endif
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from sensor_msgs/msg/JointState.msg
+// generated code does not contain a copyright notice
+
+#ifndef __sensor_msgs__msg__JointState__idl
+#define __sensor_msgs__msg__JointState__idl
+
+#include "std_msgs/msg/Header.idl"
+
+module sensor_msgs {
+  module msg {
+    // This is a message that holds data to describe the state of a set of torque controlled joints.
+    //
+    // The state of each joint (revolute or prismatic) is defined by:
+    //  * the position of the joint (rad or m),
+    //  * the velocity of the joint (rad/s or m/s) and
+    //  * the effort that is applied in the joint (Nm or N).
+    //
+    // Each joint is uniquely identified by its name
+    // The header specifies the time at which the joint states were recorded. All the joint states
+    // in one message have to be recorded at the same time.
+    //
+    // This message consists of a multiple arrays, one for each part of the joint state.
+    // The goal is to make each of the fields optional. When e.g. your joints have no
+    // effort associated with them, you can leave the effort array empty.
+    //
+    // All arrays in this message should have the same size, or be empty.
+    // This is the only way to uniquely associate the joint name with the correct
+    // states.
+    struct JointState {
+      std_msgs::msg::Header header;
+      sequence<string> name;
+      sequence<double> position;
+      sequence<double> velocity;
+      sequence<double> effort;
+    };
+  };
+};
+
+#endif  // __sensor_msgs__msg__JointState__idl
