@@ -380,3 +380,13 @@ if [ -f "$SCRIPT_DIR/expose_idl_members.py" ]; then
         echo "WARN: python3 not found; skipping expose_idl_members.py" >&2
     fi
 fi
+
+# ----------------------------------------------------------------
+# rclcpp-style umbrella structs for services and actions whose IDL holds all their structs in one
+# file (action_msgs::srv::CancelGoal, example_interfaces::action::Fibonacci, ...).
+# ----------------------------------------------------------------
+bash "$SCRIPT_DIR/add_interface_umbrellas.sh" "$folder_path"
+
+# rosidl-style constant members (State::PRIMARY_STATE_ACTIVE, GoalStatus::STATUS_SUCCEEDED, ...) next to
+# idlc's X_Constants namespaces.
+"$(command -v python3 || command -v python)" "$SCRIPT_DIR/add_constant_members.py" "$folder_path"

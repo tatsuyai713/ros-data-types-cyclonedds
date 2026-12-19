@@ -14,10 +14,10 @@ module example_interfaces {
       int32 order;
     };
     struct Fibonacci_Result {
-      sequence<int32> sequence_;
+      sequence<int32> _sequence;  // IDL escape of the keyword: the field is `sequence`
     };
     struct Fibonacci_Feedback {
-      sequence<int32> sequence_;
+      sequence<int32> _sequence;  // IDL escape of the keyword: the field is `sequence`
     };
     struct Fibonacci_SendGoal_Request {
       unique_identifier_msgs::msg::UUID goal_id;
