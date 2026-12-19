@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rcl_interfaces/msg/ListParametersResult.msg
+// generated code does not contain a copyright notice
+
+#ifndef __rcl_interfaces__msg__ListParametersResult__idl
+#define __rcl_interfaces__msg__ListParametersResult__idl
+
+
+module rcl_interfaces {
+  module msg {
+    // The resulting parameters under the given prefixes.
+    struct ListParametersResult {
+      sequence<string> names;
+      // The resulting prefixes under the given prefixes.
+      // TODO(wjwwood): link to prefix definition and rules.
+      sequence<string> prefixes;
+    };
+  };
+};
+
+#endif  // __rcl_interfaces__msg__ListParametersResult__idl
